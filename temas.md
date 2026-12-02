@@ -49,6 +49,7 @@ La Voyager 1 es una sonda espacial no tripulada de la NASA que se lanzó el 5 de
 | Años de viaje | 49 años |
 
 ![DESCRIPCIÓN CORTA](capturas/voyager1.jpg){: width="300"}
+
 *PIE DE FOTO. Imagen: NASA/JPL,[ (https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
