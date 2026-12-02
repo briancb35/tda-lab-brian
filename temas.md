@@ -48,14 +48,14 @@ La Voyager 1 es una sonda espacial no tripulada de la NASA que se lanzó el 5 de
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
 
-![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
-*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+![DESCRIPCIÓN CORTA](capturas/voyager1.jpg){: width="300"}
+*PIE DE FOTO. Imagen: NASA/JPL,[ (https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg)*
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
-- **En qué idioma:** IDIOMA.
-- **En qué formato:** FORMATO.
+- **Lo que pondría:** Una imagen de la Tierra vista desde el espacio y la frase «Un pequeño punto azul».
+- **En qué idioma:** Inglés
+- **En qué formato:** Imagen con una frase debajo
 
 ---
 
