@@ -36,6 +36,30 @@ Ada Lovelace fue una mujer inglesa que nació en 1815 y a la que le gustaban muc
 
 *PIE DE FOTO. Imagen: Alfred Edward Chalon,[ (https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg)*
 
+### 02/12 · Voyager 1
+
+La Voyager 1 es una sonda espacial no tripulada de la NASA que se lanzó el 5 de septiembre de 1977 para explorar los planetas más lejanos. Es noticia porque sigue viajando por el espacio y es el objeto creado por el ser humano que está más lejos de la Tierra. Una curiosidad es que lleva un Disco de Oro con sonidos, imágenes y saludos de diferentes idiomas para que posibles extraterrestres conozcan nuestro planeta.
+
+| Dato | Voyager 1 |
+|---|---|
+| Lanzamiento | 5-09-1977 |
+| Distancia a la Tierra | 25.900.000.000 km |
+| Velocidad | 61.000 km/h |
+| Lo que tarda su señal en llegar | 24 horas |
+| Años de viaje | 49 años |
+
+![DESCRIPCIÓN CORTA](capturas/voyager.jpg){: width="300"}
+*PIE DE FOTO. Imagen: EL AUTOR, [Wikimedia Commons](DIRECCIÓN DE LA PÁGINA DE LA IMAGEN)*
+
+**Mi Disco de Oro 2026**
+
+- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
+- **En qué idioma:** IDIOMA.
+- **En qué formato:** FORMATO.
+
+---
+
+
 ---
 
 
